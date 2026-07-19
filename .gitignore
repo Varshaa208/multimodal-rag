@@ -1,0 +1,20 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secret keys — never commit this
+.env
+
+# Generated files — too large for git
+data/pages/
+data/index/
+
+# PDFs — list paper titles in README instead of committing files
+papers/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+pymupdf
+sentence-transformers
+faiss-cpu
+google-genai
+gradio
+python-dotenv
+numpy
